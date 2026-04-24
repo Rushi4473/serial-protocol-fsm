@@ -83,7 +83,7 @@ Input:  <1113>
 Output:  
 <ACK>  
 STATE: RUNNING  
-![Output](valid Packet.png)
+
 ---
 
 ### ❌ Invalid Checksum
